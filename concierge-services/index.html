@@ -8,21 +8,21 @@
 <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
 <link rel="icon" type="image/png" sizes="192x192" href="/android-chrome-192x192.png" />
-<title>SOLACE | Concierge Services in Whitefish, Montana</title>
-<meta name="description" content="SOLACE coordinates arrival preparation, private dining, reservations, and second-home needs in Whitefish and the Flathead Valley, Montana." />
+<title>Solace Concierge | Private Concierge in the Flathead Valley</title>
+<meta name="description" content="Solace Concierge coordinates arrival prep, grocery stocking, private dining, and second-home details across Whitefish and Montana’s Flathead Valley." />
 <link rel="canonical" href="https://solacemontana.com/concierge-services/" />
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="SOLACE Concierge" />
 <meta property="og:url" content="https://solacemontana.com/concierge-services/" />
-<meta property="og:title" content="SOLACE | Concierge Services in Whitefish, Montana" />
-<meta property="og:description" content="SOLACE coordinates arrival preparation, private dining, reservations, and second-home needs in Whitefish and the Flathead Valley, Montana." />
+<meta property="og:title" content="Solace Concierge | Private Concierge in the Flathead Valley" />
+<meta property="og:description" content="Solace Concierge coordinates arrival prep, grocery stocking, private dining, and second-home details across Whitefish and Montana’s Flathead Valley." />
 <meta property="og:image" content="https://pub.hyperagent.com/api/published/pbf01KRF8CV9M_5VG4N8V282MWYF2A/img_intro_threshold.jpg" />
 <meta property="og:image:width" content="1200" />
 <meta property="og:image:height" content="630" />
 <meta property="og:locale" content="en_US" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="SOLACE | Concierge Services in Whitefish, Montana" />
-<meta name="twitter:description" content="SOLACE coordinates arrival preparation, private dining, reservations, and second-home needs in Whitefish and the Flathead Valley, Montana." />
+<meta name="twitter:title" content="Solace Concierge | Private Concierge in the Flathead Valley" />
+<meta name="twitter:description" content="Solace Concierge coordinates arrival prep, grocery stocking, private dining, and second-home details across Whitefish and Montana’s Flathead Valley." />
 <meta name="twitter:image" content="https://pub.hyperagent.com/api/published/pbf01KRF8CV9M_5VG4N8V282MWYF2A/img_intro_threshold.jpg" />
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -183,7 +183,9 @@
     opacity: 0.9; transition: opacity 0.3s ease, gap 0.3s ease;
   }
   .hero__discover:hover { opacity: 1; gap: 20px; }
-  .hero__discover-line { width: 36px; height: 1px; background: var(--cream); opacity: 0.7; }
+  .hero__inquire { min-height: 44px; padding: 12px 20px; color: #f8efdc; background: #251e18; border: 1px solid #f8efdc; opacity: 1; font-size: 12px; font-weight: 500; letter-spacing: 0.18em; }
+  .hero__inquire:hover { background: #f8efdc; color: #251e18; }
+  .hero__inquire:focus-visible { outline: 2px solid #f8efdc; outline-offset: 4px; }
   @media (max-width: 720px) {
     .hero { min-height: 540px; }
     .hero__eyebrow { letter-spacing: 0.32em; font-size: 10.5px; margin-bottom: 28px; }
@@ -554,7 +556,7 @@
   .reveal{opacity:1;transform:none}
 
   /* ─────────  SHORT INQUIRY  ───────── */
-  .inq { padding: 18vh 0 17vh; background: var(--ivory); }
+  .inq { padding: 18vh 0 17vh; background: var(--ivory); scroll-margin-top: 5rem; }
   .inq__head { text-align: center; max-width: 620px; margin: 0 auto 54px; }
   .inq__eyebrow { font-family: var(--sans); font-weight: 200; font-size: 11px; letter-spacing: 0.46em; text-transform: uppercase; color: var(--gold); margin-bottom: 30px; }
   .inq__rule { width: 36px; height: 1px; background: var(--gold); margin: 0 auto 30px; }
@@ -704,7 +706,7 @@
     <span class="nav__wordmark">Solace</span>
   </a>
   <div class="nav__right">
-    <a href="#inquire" class="nav__link">Request</a>
+    <a href="#inquire" class="nav__link">Local inquiry</a>
   </div>
 </header>
 <main>
@@ -713,9 +715,9 @@
   <div class="hero__veil" aria-hidden="true"></div>
   <div class="hero__overlay">
     <p class="hero__eyebrow">SOLACE<span class="dot"></span>Whitefish<span class="dot"></span>Montana</p>
-    <h1 class="hero__headline">SOLACE concierge services in Whitefish.</h1>
-    <p class="hero__caption">Arrival details, guest experiences, and private household coordination in the Flathead Valley.</p>
-    <a class="hero__discover" href="#intro"><span>Discover</span><span class="hero__discover-line" aria-hidden="true"></span></a>
+    <h1 class="hero__headline">Private concierge in the Flathead Valley.</h1>
+    <p class="hero__caption">From a stocked kitchen on arrival to private dinners and second-home coordination in Whitefish and across the valley.</p>
+    <a class="hero__discover hero__inquire" href="#inquire">Start a local inquiry</a>
   </div>
 </section>
 <section class="local-info" id="intro"><div class="container"><div class="local-copy">
@@ -766,7 +768,7 @@
     <div class="inq__head reveal">
       <p class="inq__eyebrow">Whitefish &amp; the Flathead Valley</p>
       <div class="inq__rule"></div>
-      <h2 class="inq__title" id="inq-title">Begin with the details.</h2>
+      <h2 class="inq__title" id="inq-title">Tell us what you’d like handled.</h2>
       <p class="inq__sub">Tell us the location, dates, and what you have in mind. Guests of a partner vacation rental may also begin with their host.</p>
     </div>
     <form class="inq__form reveal" data-inquiry data-source="concierge-services" novalidate>
